@@ -1,0 +1,355 @@
+{
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "# Kroužek Pythonu: Základy v Jupyter Notebooku\n",
+        "\n",
+        "**Pokyny pro práci v notebooku:**\n",
+        "* Kód piš do připravených buněk pod každým zadáním a spouštěj ho klávesovou zkratkou `Shift + Enter`.\n",
+        "* U každého úkolu si ověř, že výstup odpovídá očekávání.\n",
+        "* Pokud si nebudeš jistý/á, vyzkoušej si chování proměnných nebo cyklů v samostatné pomocné buňce."
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "## 1. Proměnné, datové typy a ukládání dat\n",
+        "\n",
+        "### Úkol 1.1: Profil hráče\n",
+        "Vytvoř proměnné pro herní postavu:\n",
+        "* `jmeno` (text / `str`)\n",
+        "* `uroven` (celé číslo / `int`)\n",
+        "* `zivoty` (desetinné číslo / `float`, např. `100.0`)\n",
+        "* `ma_vip` (pravdivostní hodnota / `bool`)\n",
+        "\n",
+        "Vypiš přehlednou větu pomocí f-stringu, která bude obsahovat všechny tyto údaje."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 1.1\n",
+        "jmeno = \"\"\n",
+        "uroven = 1\n",
+        "zivoty = 100.0\n",
+        "ma_vip = False\n",
+        "\n",
+        "# Vypiš větu pomocí f-stringu:\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 1.2: Převod jednotek a úprava hodnoty\n",
+        "Ulož do proměnné `teplota_c` hodnotu `25.5` (stupně Celsia). Vypočítej teplotu ve Fahrenheitech podle vzorce $F = C \\cdot 1.8 + 32$, ulož ji do `teplota_f` a vypiš obě hodnoty zaokrouhlené na jedno desetinné místo."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 1.2\n",
+        "teplota_c = 25.5\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 1.3: Uložení výsledku do proměnné\n",
+        "Načti od uživatele pomocí `input()` oblíbené číslo, převeď ho na celé číslo a ulož do proměnné `cislo`. Pak jeho hodnotu **přepiš** (aktualizuj) tak, aby byla dvojnásobná, a výsledek vypiš."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 1.3\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "## 2. Podmínky (`if`, `elif`, `else`)\n",
+        "\n",
+        "### Úkol 2.1: Vstup do kina\n",
+        "Vytvoř proměnnou `vek`. Podle její hodnoty vypiš:\n",
+        "* méně než 12 let: `\"Dětský lístek\"`\n",
+        "* 12 až 17 let (včetně): `\"Studentský lístek\"`\n",
+        "* 18 let a více: `\"Dospělý lístek\"`"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 2.1\n",
+        "vek = 15\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 2.2: Sudé nebo liché dělitelné třemi\n",
+        "Napiš program, který zkontroluje proměnnou `n` (např. `n = 12`):\n",
+        "* pokud je `n` dělitelné 2 i 3 zároveň, vypiš `\"Dělitelné 6\"`,\n",
+        "* jinak pokud je sudé, vypiš `\"Sudé\"`,\n",
+        "* jinak vypiš `\"Ostatní\"`."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 2.2\n",
+        "n = 12\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "## 3. Práce se seznamy (`list`)\n",
+        "\n",
+        "### Úkol 3.1: Nákupní seznam\n",
+        "Vytvoř seznam `nakupy = [\"mléko\", \"chléb\", \"jablka\"]`.\n",
+        "1. Přidej na konec položku `\"sýr\"` (`.append()`).\n",
+        "2. Vlož na druhý index položku `\"vajíčka\"` (`.insert()`).\n",
+        "3. Změň poslední položku na `\"rohlíky\"`.\n",
+        "4. Odstraň položku `\"chléb\"` (`.remove()`).\n",
+        "5. Vypiš aktuální seznam a jeho délku (`len()`)."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 3.1\n",
+        "nakupy = [\"mléko\", \"chléb\", \"jablka\"]\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 3.2: Řezání seznamu (slicing)\n",
+        "Máš seznam `znamky = [1, 2, 1, 3, 1, 2, 4, 1]`. Vypiš:\n",
+        "* první tři prvky,\n",
+        "* poslední dva prvky,\n",
+        "* každý druhý prvek od začátku."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 3.2\n",
+        "znamky = [1, 2, 1, 3, 1, 2, 4, 1]\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "## 4. Cyklus `for`\n",
+        "\n",
+        "### Úkol 4.1: Průchod seznamem\n",
+        "Máš seznam `ovoce = [\"jablko\", \"banán\", \"kiwi\", \"pomeranč\"]`. Pomocí cyklu `for` vypiš každé ovoce očíslované od 1:\n",
+        "```text\n",
+        "1. jablko\n",
+        "2. banán\n",
+        "3. kiwi\n",
+        "4. pomeranč\n",
+        "```"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 4.1\n",
+        "ovoce = [\"jablko\", \"banán\", \"kiwi\", \"pomeranč\"]\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 4.2: Součet a filtrování čísel\n",
+        "Máš seznam `cisla = [4, 15, 8, 23, 2, 16, 42, 7]`. Pomocí cyklu `for` spočítej a vypiš:\n",
+        "1. součet všech čísel v seznamu,\n",
+        "2. kolik je v seznamu čísel větších než 10."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 4.2\n",
+        "cisla = [4, 15, 8, 23, 2, 16, 42, 7]\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 4.3: Malá násobilka s `range()`\n",
+        "Pomocí `for` a `range()` vypiš násobilku čísla `7` od `1` do `10` ve formátu `7 x 3 = 21`."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 4.3\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "## 5. Cyklus `while`\n",
+        "\n",
+        "### Úkol 5.1: Odpočet\n",
+        "Vytvoř proměnnou `odpocet = 5`. Pomocí cyklu `while` vypisuj hodnotu a snižuj ji o 1, dokud nedojde na `0`. Na závěr vypiš `\"Start!\"`."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 5.1\n",
+        "odpocet = 5\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 5.2: Zadávání hesla\n",
+        "Nastav správné heslo v proměnné `spravne_heslo = \"python123\"`. Pomocí cyklu `while` se ptej uživatele na heslo pomocí `input()`, dokud nezadá správné heslo. Po zadání správného hesla vypiš `\"Přístup povolen.\"`."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 5.2\n",
+        "spravne_heslo = \"python123\"\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "### Úkol 5.3: Hledání prvního velkého čísla (`break`)\n",
+        "Máš seznam `hodnoty = [3, 5, 9, 12, 50, 4, 100]`. Použij cyklus `while` (s indexem `i = 0`) a najdi **první** číslo větší než 20. Jakmile ho najdeš, vypiš ho a cyklus ukonči pomocí `break`. Ošetři i případ, že by v seznamu žádné takové číslo nebylo."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení úkolu 5.3\n",
+        "hodnoty = [3, 5, 9, 12, 50, 4, 100]\n",
+        "i = 0\n",
+        "\n"
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "metadata": {},
+      "source": [
+        "---\n",
+        "## 6. Bonusový úkol: Spojení všeho dohromady\n",
+        "\n",
+        "Vytvoř prázdný seznam `ukoly = []`. Pomocí cyklu `while` nabízej uživateli jednoduché menu:\n",
+        "* `1` – přidat úkol (uloží text do seznamu `ukoly`),\n",
+        "* `2` – vypsat všechny úkoly (pomocí cyklu `for` s číslováním),\n",
+        "* `3` – smazat první úkol ze seznamu (pokud seznam není prázdný),\n",
+        "* `0` – ukončit program."
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {},
+      "outputs": [],
+      "source": [
+        "# Zde napiš své řešení bonusového úkolu\n",
+        "ukoly = []\n",
+        "\n"
+      ]
+    }
+  ],
+  "metadata": {
+    "kernelspec": {
+      "display_name": "Python 3",
+      "language": "python",
+      "name": "python3"
+    },
+    "language_info": {
+      "codemirror_mode": {
+        "name": "ipython",
+        "version": 3
+      },
+      "file_extension": ".py",
+      "mimetype": "text/x-python",
+      "name": "python",
+      "nbconvert_exporter": "python",
+      "pygments_lexer": "ipython3",
+      "version": "3.10.0"
+    }
+  },
+  "nbformat": 4,
+  "nbformat_minor": 4
+}
